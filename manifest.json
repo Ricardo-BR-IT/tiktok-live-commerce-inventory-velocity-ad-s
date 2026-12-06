@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-live-commerce-inventory-velocity-ad-s",
+  "name": "TikTok Live-Commerce Inventory Velocity & Ad-Spend Balancer",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Live-Commerce Profitability",
+  "pitch_summary": "Automates real-time ad-spend throttling by cross-referencing live inventory velocity with TikTok Shop payout margins, preventing overselling and negative-margin ad delivery. It calculates the exact CPA floor per SKU to ensure every live-stream minute maximizes net profit after shipping subsidies.",
+  "price_display": "R$ 299,90/mês",
+  "actions": [
+    "sync_live_inventory_velocity",
+    "calculate_dynamic_cpa_floor",
+    "trigger_ad_spend_throttle"
+  ],
+  "sample_payload": {
+    "sku_id": "TS-99821-BR",
+    "current_stock_level": 450,
+    "live_conversion_rate_pct": 3.2,
+    "shipping_subsidy_per_unit": 12.5,
+    "target_net_margin_pct": 18.5,
+    "ad_spend_cap_enabled": true
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.product.read",
+    "ads.campaign.read",
+    "ads.campaign.write"
+  ],
+  "payment_url": "https://buy.stripe.com/4gM14pgMF8Gec0s8ob9N02N"
+}
